@@ -1,0 +1,122 @@
+:root {
+    --accent-color: #cba6f7;
+    --text-color: #cdd6f4;
+    --background-color: #11111b;
+    --body-color: #181825;
+    --footer-color: #1e1e2e;
+    --shadow-color: rgba(0, 0, 0, 30%);
+    
+    --icon-size: 50px;
+    --default-spacing: 1ch;
+    
+    --nameplate-height: 35px;
+    --nameplate-font-size: 26px;
+    --nameplate-padding: 3px;
+    --nameplate-icon-size: 25px;
+    --nameplate-icon-gap: 5px;
+    --nameplate-color: rgba(0, 0, 0, 25%);
+}
+
+@font-face {
+    font-family: Minecraftia;
+    src: url(minecraftia.ttf);
+}
+
+body {
+    background: var(--background-color);
+    color: var(--text-color);
+    font-family: Minecraftia, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+#right {
+    max-width: 460px;
+    box-sizing: border-box;
+}
+
+#left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--default-spacing);
+}
+
+.nameplate {
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--nameplate-color);
+    height: var(--nameplate-height);
+    font-size: var(--nameplate-font-size);
+    padding: var(--nameplate-padding);
+}
+
+.nameplate > .text {
+    height: var(--nameplate-height);
+}
+
+.tier-icon {
+    display: block;
+    width: var(--nameplate-icon-size);
+    height: var(--nameplate-icon-size);
+    padding-right: var(--nameplate-icon-gap);
+}
+
+.tier-label {
+    color: #f89f5a;
+}
+
+.tier-seperator {
+    color: #AAAAAA;
+}
+
+.username {
+    background: linear-gradient(90deg, #cba6f7, #ffffff);
+    background-clip: text;
+    color: transparent;
+}
+
+main {
+    background-color: var(--body-color);
+    padding: 5em;
+    box-shadow: 10px 10px 10px var(--shadow-color);
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4em;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+#connections {
+    display: flex;
+    gap: var(--default-spacing);
+}
+
+.connection {
+    display: block;
+    width: var(--icon-size);
+    height: var(--icon-size);
+    
+    background-color: var(--text-color);
+    mask: var(--icon) center / contain no-repeat;
+    -webkit-mask: var(--icon) center / contain no-repeat;
+    
+    transition: background-color linear 0.2s;
+}
+
+.connection:hover {
+    background-color: var(--accent-color);
+}

@@ -1,32 +1,44 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Projects | Text Tools</title>
-    <link rel="stylesheet" href="css/main.css" />
-    <script src="js/search.js"></script>
-  </head>
-  <body>
-    <div id="header"></div>
-
-    <h1 class="title text">Projects</h1>
-    <div class="main">
-      <input
-        id="search"
-        class="textarea"
-        placeholder="Search"
-        onkeyup="filter()"
-      />
-      <div class="main__projects">
-        <a href="https://thevoidblock.github.io/text-tools" id="sort" class="sort">
-          <div class="main__projects__">
-            <h1 class="text">Text Tools</h1>
-            <p class="text-secondary">
-              Useful tools for doing things to your text
-            </p>
-          </div>
-      </div>
+<html lang="en">
+<head>
+    <title>TheVoidBlock</title>
+    <link rel="icon" href="https://render.crafty.gg/2dsvg/head/967e3d4f-c3d3-48b9-9989-79387adcbfec">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<main>
+    <div id="left">
+        <label class="nameplate">
+            <img class="tier-icon" src="assets/icons/crystal.svg" alt="Crystal icon"/>
+            <span class="tier-label text">HT3</span>
+            <span class="tier-seperator text">&nbsp;|&nbsp;</span>
+            <span class="username text">TheVoidBlock</span>
+        </label>
+        <img src="https://render.crafty.gg/3d/bust/967e3d4f-c3d3-48b9-9989-79387adcbfec?size=230" alt="TheVoidBlock's Skin">
     </div>
-
-    <div id="footer"></div>
-  </body>
+    
+    <div id="right">
+        <p>hey! I'm TheVoidBlock, an open source developer who loves to mod Minecraft whenever I'm bored.</p>
+        <p>oh yeah, I also play a lot of crystal pvp...</p>
+    
+        <div id="connections">
+            <a href="https://github.com/TheVoidBlock" aria-label="GitHub">
+                <span class="connection" style="--icon: url('assets/icons/github.svg')"></span>
+            </a>
+            <a href="https://modrinth.com/user/TheVoidBlock" aria-label="Modrinth">
+                <span class="connection" style="--icon: url('assets/icons/modrinth.svg')"></span>
+            </a>
+            <a href="https://namemc.com/profile/967e3d4f-c3d3-48b9-9989-79387adcbfec" aria-label="NameMC">
+                <span class="connection" style="--icon: url('assets/icons/namemc.svg')"></span>
+            </a>
+            <a href="https://discord.gg/sZ2Vur8DyZ" aria-label="Discord">
+                <span class="connection" style="--icon: url('assets/icons/discord.svg')"></span>
+            </a>
+            <a href="https://www.youtube.com/@TheVoidBlock" aria-label="YouTube">
+                <span class="connection" style="--icon: url('assets/icons/youtube.svg')"></span>
+            </a>
+        </div>
+    </div>
+</main>
+</body>
 </html>
